@@ -1,38 +1,101 @@
-# Alex Developer
+# Kevin Bueno
 
-San Francisco, CA · alex@example.com · github.com/alexdev · linkedin.com/in/alexdev
+**Frontend Developer** — Miami, United States of America
 
-## Summary
+[Portfolio](https://www.kbueno-studio.com/) · [LinkedIn](https://www.linkedin.com/in/kevin-bueno-0a8809218/) · [WorkInWeb](https://weworkinweb.com/en/) · kbueno1077@gmail.com
 
-Full-stack engineer with 6+ years building SaaS products in TypeScript, React, and Node.js. Shipped customer-facing workflows end-to-end, from accessible UI through backend APIs, with a focus on reliability, maintainability, and clear cross-functional delivery.
+---
 
-## Work Experience
+## Profile
 
-### Senior Software Engineer — Example Co (2021–Present)
+Dynamic Frontend Developer specializing in JavaScript and TypeScript, with a strong focus on creating intuitive user interfaces using React.js. Committed to enhancing functionality and user experience through innovative design and efficient code. Expertise in Agile methodologies ensures alignment with project goals while delivering high-quality results. Leverages AI-assisted development tools (Cursor, GitHub Copilot) to accelerate delivery while maintaining full ownership of code quality — reviewing, testing, and understanding every change rather than shipping unverified output. Thrives in collaborative environments, continuously contributing to team success, project excellence, and personal growth.
 
-- Built REST and GraphQL services in Node.js and PostgreSQL for customer account, reporting, and admin workflows used by 2M+ monthly active users.
-- Led the React 18 and TypeScript migration for a core customer dashboard, reducing the bug backlog 30% while keeping weekly releases on schedule.
-- Reworked validation, pagination, and error contracts on high-volume account-management APIs so ambiguous customer states were easier to detect, debug, and resolve.
-- Partnered with design and product to ship accessible onboarding and account-settings flows, reaching WCAG 2.1 AA on core product surfaces.
-- Added Datadog dashboards and alerts for latency, error-rate, and queue-depth trends, giving on-call engineers faster signals for production regressions.
-- Mentored two engineers through design docs, code reviews, and rollout planning for shared platform changes used across product teams.
-
-**Notable work:** Led the account-state modernization project, replacing scattered frontend checks with typed API contracts and feature-flagged rollout paths for plan status, workspace settings, and customer-visible notifications.
-
-### Software Engineer — Startup Labs (2018–2021)
-
-- Delivered Stripe subscription and lifecycle webhook integrations for a self-serve SaaS product, covering plan changes, checkout handoff, and customer account updates.
-- Built Node.js services and React admin tools for support teams to inspect subscription state, retry account updates, and resolve onboarding issues.
-- Introduced GitHub Actions CI/CD and automated preview deployments, reducing release handoff time from hours to minutes for product engineers.
-- Added PostgreSQL data-quality checks and background jobs for provisioning workflows triggered by payment and signup events.
-- Wrote Jest and Playwright coverage for signup, subscription, and account-management paths that previously depended on manual QA.
+---
 
 ## Skills
 
-- **Languages & frameworks:** TypeScript, JavaScript, React, Node.js, Express, GraphQL
-- **Data & infrastructure:** PostgreSQL, Redis, RabbitMQ, AWS (EC2, S3), Docker, OpenAPI, Stripe
-- **Quality & tooling:** Git, GitHub Actions, CI/CD, Jest, Playwright, Datadog, feature flags
+**Languages:** TypeScript, JavaScript, HTML, CSS, Java
+
+**Frameworks & Libraries:** React.js, Next.js, Astro.js, React Native, Svelte, Vue.js
+
+**Styling & UI:** Tailwind CSS, Material UI, HeroUI, shadcn/ui
+
+**State Management:** Redux, Zustand, Recoil, React Context
+
+**Backend & Database:** Supabase, MongoDB, PostgreSQL, Neon, Convex, Xata
+
+**Testing:** Jest, React Testing Library
+
+**Tools:** Cursor, VS Code, WebStorm, Git, Postman, Vercel, Agile methodologies
+
+**AI-Assisted Development:** Cursor, GitHub Copilot, ChatGPT, Claude, Gemini — used for scaffolding, refactoring, and test generation, with human review and ownership of all shipped code
+
+**Soft Skills:** Fast learner, adaptability, teamwork, communication, detail-oriented, dedicated team player
+
+---
+
+## Employment History
+
+### Lead Frontend Developer — Front10 / Retail TravelPass, Miami
+*July 2023 — Present*
+
+- Lead Frontend Developer for a highly customizable and responsive Flight Search and Booking Engine, transforming designs into efficient, high-quality, and tested code to enhance user experience and functionality.
+- Developed and maintained features for a highly adaptable interface, tailored to meet the unique needs of various airline clients.
+- Utilized Agile methodologies to estimate tasks and prioritize work effectively, ensuring alignment with project goals and efficient execution.
+
+*Live: [Azores Airlines](https://book.azoresairlines.pt/booking/) · [Cyprus Airways](https://book.cyprusairways.com/booking/)*
+
+### Founder and Developer — WorkInWeb, Miami
+*September 2024 — Present*
+
+- Founded WorkInWeb as a passion project to create simple, affordable websites for small businesses.
+- Leverage web development and design skills to help businesses establish a strong online presence without the high costs typically associated with web development.
+- Delivered client sites including [Kindly Hearts Homecare](https://www.kindlyheartshomecare.com/), [The Florida Clinics Aesthetics](https://www.thefloridaclinicsaesthetics.com/), [Snappy Kit](https://snappy-kit.com/), and [EZ2Chart](https://www.ez2chart.com/).
+
+*Link: [WorkInWeb](https://weworkinweb.com/en/)*
+
+### Frontend Developer — Front10 / Woxo, Miami
+*November 2021 — July 2023*
+
+- Spearheaded the implementation of multiple modules for an innovative online video creation tool, enhancing functionality and user experience.
+- Leveraged JavaScript and TypeScript alongside modern libraries like React.js to construct user interfaces, manage data flow, and implement tests.
+- Thrived in a fast-paced environment, consistently contributing innovative ideas and swiftly executing them for continuous improvement.
+- Redesigned modules to enhance efficiency, resulting in substantial performance improvements.
+- Developed and enhanced a core video library for the seamless playback and customization of in-flight video.
+
+*Link: [Woxo](https://woxo.tech/)*
+
+---
+
+## Selected Projects
+
+- **Portfolio** — Personal portfolio and design studio site. *(TypeScript, Next.js)* — [kbueno-studio.com](https://www.kbueno-studio.com/)
+- **Lumidraw** — Drawing / sketching web app. *(TypeScript, Next.js)* — [lumidraw.kbueno-studio.com](https://lumidraw.kbueno-studio.com/)
+- **Beer Warehouse** — App to manage and track a beer collection. *(TypeScript, React)* — [beer-warehouse.kbueno-studio.com](https://beer-warehouse.kbueno-studio.com/en)
+- **Trip Planner** — Web app for planning and organizing trips. *(TypeScript, React)*
+- **Gym Stats** — Track and visualize workout progress. *(TypeScript, React)*
+- **Olympus Dominoes** — Dominoes game & scoring app. *(JavaScript, React)*
+- **Next.js AI SDK** — Experiments with the Vercel AI SDK in Next.js. *(TypeScript, Next.js)*
+
+---
 
 ## Education
 
-B.S. Computer Science — State University (2019)
+### Bachelor in Computer Science
+**Central University "Marta Abreu" Las Villas** — Santa Clara, Cuba
+*September 2016 — November 2021*
+
+- Developed custom programs for enterprises using Java, as part of the University program for real-world work practices.
+
+---
+
+## Languages
+
+- Spanish (native)
+- English (professional working proficiency)
+
+---
+
+## Hobbies
+
+Playing dominoes, working out, travel, tech enthusiast.
